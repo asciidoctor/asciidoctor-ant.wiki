@@ -1,0 +1,8 @@
+= Welcome to the asciidoctor-ant wiki!
+
+== How to release ?
+
+[source]
+----
+mvn clean deploy -Psonatype-oss-release
+----

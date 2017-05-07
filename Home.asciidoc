@@ -3,11 +3,13 @@
 == How to release ?
 
 1. Verify version in pom.xml
-2.
+2. Release (need gpg installed)
+
 [source]
 ----
 mvn clean deploy -Psonatype-oss-release
 ----
+
 3. Go to https://oss.sonatype.org/ in Staging Repositories
 4. Search orgasciidoctor-XXX
 5. Close staging and then release
